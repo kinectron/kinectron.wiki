@@ -32,3 +32,11 @@ Open Visual Studio and use the Audio Recorder app
 * [Kinect 4 Windows (Part 06) - Kinect Audio Fundamentals](https://www.youtube.com/watch?v=OHsvDjyksOA)
 
 * [WASAPI](https://msdn.microsoft.com/en-us/library/windows/desktop/dd371455(v=vs.85).aspx)
+
+* [Using the Kinect as an audio device](https://msdn.microsoft.com/en-us/library/jj883682.aspx)
+
+* [Configuring the DMO](https://msdn.microsoft.com/en-us/library/jj883683.aspx)
+
+* [Audio Stream](https://msdn.microsoft.com/en-us/library/jj131026.aspx)
+
+
