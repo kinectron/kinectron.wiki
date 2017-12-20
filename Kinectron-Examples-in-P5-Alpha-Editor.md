@@ -11,14 +11,16 @@ Getting Started
 http://alpha.editor.p5js.org/lisajamhoury/sketches/HJlazXuGz
 
 Getting Started Multiple 
-
+http://alpha.editor.p5js.org/lisajamhoury/sketches/BJBbQ7uMf
 
 Joint 
 http://alpha.editor.p5js.org/lisajamhoury/sketches/SkiBHwX1f
 
 Multiframe
+http://alpha.editor.p5js.org/lisajamhoury/sketches/ryeHm7dGG
 
 Record
+http://alpha.editor.p5js.org/lisajamhoury/sketches/Bkbh7XuzG
 
 Skeleton
 http://alpha.editor.p5js.org/lisajamhoury/sketches/H1t6wTggf
