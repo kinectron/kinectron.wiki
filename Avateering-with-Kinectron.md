@@ -19,6 +19,7 @@ Helpful Links:
 * [Kinect SDK Documentation for joint orientation structure](https://msdn.microsoft.com/en-us/library/microsoft.kinect.kinect.jointorientation.aspx)
 * [Understanding Kinect Coordinate Mapping by Vangos Pterneas](https://pterneas.com/2014/05/06/understanding-kinect-coordinate-mapping/)
 * [Microsoft Avateering C# Sample](https://msdn.microsoft.com/en-us/library/jj131041.aspx)
+* [Node Kinect joint translator](https://github.com/lisajamhoury/Kinect-Joint-Translate)
 * [Video of the Laura Chen cat example for 2D live rigging](https://vimeo.com/205065634)
 * [The Best I was able to do last year](https://vimeo.com/212533357)
 * [Rigging branch commits](https://github.com/kinectron/kinectron/commits/rigging)
