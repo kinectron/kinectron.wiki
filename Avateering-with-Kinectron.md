@@ -28,7 +28,7 @@ Additional Random Notes and Links from My Thesis Journal:
 **April 2, 2017**
 I turned back to looking at rigging this weekend. The code that I’m working with is the 3D Elmo code from Laura Chen’s Microstories Live project with Shawn. In this project, Laura was able to get Kinect joints working with an export from Blender is js format.
 
-I was able to (rebuild her code and get it working with Kinectron)[https://github.com/kinectron/kinectron/tree/rigging/examples/threejs_examples/elmo].
+I was able to [rebuild her code and get it working with Kinectron](https://github.com/kinectron/kinectron/tree/rigging/examples/threejs_examples/elmo).
 
 But unfortunately I still don’t understand a lot of what she did to make this work. Including:
 
