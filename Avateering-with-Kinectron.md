@@ -3,12 +3,14 @@ The Goal:
 
 Where things are at (as of 1/15/2018): 
 
-* I tried a lot of different angles with pretty limited success. The main issue is that the Kinect skeleton doesn’t match with the fuse skeleton. So, some translation needs to be done. The biggest help here would be to understand the kinematics of the kinect and the fuse/mixamo avatars. I reached out to some people I know at the Games Center last year for some help understanding this, but couldn't find anyone to help at the time.
+* I tried a lot of different angles with pretty limited success. There are two main issues:
+1. As of last year the fuse FBX would not work in three.js becuase the binary FBX was not supported. So I was working with the DAE/collada out of Fuse/Mixamo.  
+2. The Kinect skeleton doesn’t match with the Fuse skeleton. So, some translation needs to be done. In order to do this, we need to understand the kinematics of both the Kinect data and the avatar. 
 
 Next Steps: 
 
-* Take a look back at avateering with joint positions. I’ve tried this in the past, but [this article](https://blogs.windows.com/buildingapps/2017/04/18/building-telepresence-app-hololens-kinect/#oUYUdZPH2YAEtJiB.97) may have some helpful info. 
 * Look back at using fbx from Mixamo. This was originally off the table because the FBX binary format (which Mixamo uses) wasn’t yet supported by three.js. There has been a lot of forward movement on this, though, so it would be helpful to look through [this thread](https://github.com/mrdoob/three.js/issues/9860) and see how far along it is currently.
+* Take a look back at avateering with joint positions. I’ve tried this in the past, but [this article](https://blogs.windows.com/buildingapps/2017/04/18/building-telepresence-app-hololens-kinect/#oUYUdZPH2YAEtJiB.97) may have some helpful info that I didn't have in the past.
 
 Helpful Links: 
 
