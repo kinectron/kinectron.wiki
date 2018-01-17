@@ -1,6 +1,9 @@
+The Goal:
+* The goal is to get fuse/mixamo avatars working in three.js with Kinectron rigging. 
+
 Where things are at (as of 1/15/2018): 
 
-* I tried a lot of different angles with pretty limited success. The main goal was to get fuse/mixamo avatars working in three.js with Kinectron rigging. The main issue is that the Kinect skeleton doesn’t match with the fuse skeleton. So, some translation needs to be done. The biggest help here would be to understand the kinematics of the kinect and the fuse/mixamo avatars. I reached out to some people I know at the Games Center last year for some help understanding this, but couldn't find anyone to help at the time.
+* I tried a lot of different angles with pretty limited success. The main issue is that the Kinect skeleton doesn’t match with the fuse skeleton. So, some translation needs to be done. The biggest help here would be to understand the kinematics of the kinect and the fuse/mixamo avatars. I reached out to some people I know at the Games Center last year for some help understanding this, but couldn't find anyone to help at the time.
 
 Next Steps: 
 
