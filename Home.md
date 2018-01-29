@@ -1,1 +1,5 @@
-Welcome to the kinectron wiki!
+Welcome to the Kinectron wiki!
+
+Here are the current pages:
+
+* []()
