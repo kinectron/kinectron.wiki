@@ -64,7 +64,7 @@ I followed Bruno Imbrizi's tutorial and downloaded the final model from him and 
 
 Link to code 
 
-[*https://drive.google.com/drive/folders/19tAbvw4fJoYopKbu3UoxCF6rZlKTH0P-?usp=sharing*](https://drive.google.com/drive/folders/19tAbvw4fJoYopKbu3UoxCF6rZlKTH0P-?usp=sharing)
+[*https://github.com/Tiriree/Avartron*](https://github.com/Tiriree/Avartron)
 
 Next step:
 
