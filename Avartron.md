@@ -60,7 +60,7 @@ Another problem that I found is the skeleton is not correct position and it's al
 
 I followed Bruno Imbrizi's tutorial and downloaded the final model from him and try it. Now it works 
 
-[*https://drive.google.com/file/d/1x27AwtaZnTVpLVvK8iaz-awsSE7Yy2w4/view?usp=sharing*](https://drive.google.com/file/d/1x27AwtaZnTVpLVvK8iaz-awsSE7Yy2w4/view?usp=sharing)
+![](https://static.notion-static.com/5ede2b16-634f-47ac-9348-1abd4130aa62/bvhtothreejs.gif)
 
 Link to code 
 
