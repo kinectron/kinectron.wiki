@@ -80,6 +80,9 @@ rigging kinect skeleton joint to three.js
 
 
 
+-------------------------------------------
+
+
 ***6/5/2018***
 
 The first problem was solved. We were able to run Mixamo fbx file into three.js. The new version of FBX loader works for binary FBX file. 
