@@ -77,3 +77,25 @@ rigging kinect skeleton joint to three.js
 - [https://forums.adobe.com/thread/2374710](https://forums.adobe.com/thread/2374710)
 - [https://wiki.blender.org/index.php/User:Mont29/Foundation/FBX_File_Structure](https://wiki.blender.org/index.php/User:Mont29/Foundation/FBX_File_Structure)
 - [https://research.cs.wisc.edu/graphics/Courses/cs-838-1999/Jeff/BVH.html](https://research.cs.wisc.edu/graphics/Courses/cs-838-1999/Jeff/BVH.html)
+
+
+
+***6/5/2018***
+
+The first problem was solved. We were able to run Mixamo fbx file into three.js. The new version of FBX loader works for binary FBX file. 
+
+The kinect skeleton still doesn't match with mixamo FBX file. I asked Sebastian and he explained me the way to make it works is I have to understand how things are array in FBX. I couldn't read it from atom. 
+
+He imported the Mixamo model in blender  
+
+![](https://www.notion.so/file/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F0b957861-1932-49fa-9386-4d0abb2fdea3%2Fblenderq.gif)
+
+![](https://www.notion.so/file/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F5c31c3ba-7832-4b46-a2f8-046e6a02b2bf%2FScreenshot2018-06-0513.25.56.png)
+
+the arrangement of the skeleton is weird. I don't know if this will cause the problem on future.
+
+Then we export the model to Ascii FBX file and open it again in three.js. Now it's giving me error. But we can read the file in atom. I still don't really understand how *FBX arrangement.*
+
+So I tried another file, from Lisa's note. I tried .dae file instead. Using three.js collada loader 
+
+![](https://www.notion.so/file/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F698ad6eb-ddd4-4fdf-82d7-8b5331b20aa9%2Fdaeloader.gif)
